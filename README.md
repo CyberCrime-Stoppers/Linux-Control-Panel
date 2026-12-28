@@ -1,3 +1,6 @@
+## DO NOT INSTALL IF YOU DON'T KNOW WHAT YOUR DOING, THIS IS STILL IN EARLY DEVELOPMENT, USE IT AT YOUR OWN RISK. TESTING STAGES.
+## AI DRIVEN, THEN A HUMAN WILL GO THROUGH AND FIX, DEBUG FOR BETTERING FOR POWER USERS, AND ITS FUTURE GOAL
+
 ### This Linux App will be for a Linux Destribution that is being developed by 'C.C.S Scott Dev' also will work for other linux distros
   
   ## Linux Control Panel 
